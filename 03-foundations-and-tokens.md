@@ -70,10 +70,11 @@ Green: `#788c5d` as the tertiary accent
 
 ### Typography
 
+```css
   {
   @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Outfit:wght@100..900&display=swap');
   @import url('https://fonts.googleapis.com/css2?family=Rubik+Dirt&display=swap');
-  @import url('https://fonts.googleapis.com/css2?family=Rubik+Dirt&family=Special+Elite&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Special+Elite&display=swap');
   @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
   
   :css:root {
@@ -92,6 +93,7 @@ Green: `#788c5d` as the tertiary accent
     --sw-font-accent:     var(--sw-font-heading);
     --sw-font-legal:      var(--sw-font-body);
   }
+```
 
 ### Spacing
 
